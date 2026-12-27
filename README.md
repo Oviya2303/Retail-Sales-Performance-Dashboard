@@ -2,6 +2,8 @@
 
 An interactive sales dashboard that tracks revenue, profit, and discount impact across UAE regions, product categories, and customer segments.
 
+Live Dashboard: https://oviya2303.github.io/Retail-Sales-Performance-Dashboard/
+
 ---
 
 ## Business Questions
