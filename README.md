@@ -79,6 +79,7 @@ An interactive sales dashboard that tracks revenue, profit, and discount impact 
 ## Author
 
 Oviya T
+
 Data Analyst
 
 linkedin.com/in/oviya-t | oviyat001@gmail.com
